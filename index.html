@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="AKSHIFT. Electric bike and dirt track bike modifications and parts.">
+  <link rel="canonical" href="https://akshift.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>AKSHIFT — E-bike &amp; dirt bike parts</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="./">AKSHIFT</a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <button id="theme-toggle" type="button">Light mode</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">AK<span>MODS</span></h1>
+      <model-viewer id="bike" src="assets/bike-optimized.glb" alt="Interactive 3D e-bike. Drag to rotate." camera-controls touch-action="pan-y" camera-orbit="20deg 78deg auto" field-of-view="32deg" shadow-intensity="1" exposure="1.8" environment-image="neutral" interaction-prompt="none" loading="eager">
+        <div slot="progress-bar" id="model-loading">Loading bike…</div>
+      </model-viewer>
+      <p id="model-error" hidden>Bike couldn’t load. <button id="retry-model" type="button">Retry</button></p>
+      <a class="shop-link" href="#shop">Shop e-bike parts ↓</a>
+    </section>
+    <section id="shop" class="shop">
+      <h2>E-bike &amp; dirt bike parts</h2>
+      <div id="product-grid" class="product-grid"></div>
+      <p id="checkout-message" role="status"></p>
+    </section>
+  </main>
+  <footer>
+    <span>© <span id="year">2026</span> AKSHIFT</span>
+    <a href="https://sketchfab.com/3d-models/midnight-trail-bike-2afec4f540754ba5a8d9acab7d5aeb91" target="_blank" rel="noopener">Bike model by united_official123 <span>(CC BY 4.0)</span></a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680">
+  <rect width="800" height="680" fill="#202024"/>
+  <g transform="translate(400 320) rotate(-6)">
+    <path d="M-185-145H185L215-105 175 145H-175L-215-105Z" fill="#111113" stroke="#b58aff" stroke-width="5"/>
+    <circle cx="-158" cy="-112" r="7" fill="#62626b"/>
+    <circle cx="158" cy="-112" r="7" fill="#62626b"/>
+    <circle cx="-142" cy="112" r="7" fill="#62626b"/>
+    <circle cx="142" cy="112" r="7" fill="#62626b"/>
+    <text x="0" y="-45" fill="#b58aff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="32">AKSHIFT</text>
+    <text x="0" y="80" fill="#f2f2f2" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="125">01</text>
+  </g>
+  <text x="400" y="615" fill="#aaaaaf" text-anchor="middle" font-family="Arial, sans-serif" font-size="19">Placeholder image</text>
+</svg>
